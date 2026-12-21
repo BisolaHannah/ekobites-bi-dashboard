@@ -9,7 +9,7 @@ An end-to-end business intelligence project for **EkoBites**, a **fictional** fo
 
 | Overview | Detail | Insights |
 |---|---|---|
-| ![Overview](powerbi/overview.png.PNG) | ![Detail](powerbi/details.png.PNG) | ![Insights](Powerbi/insights.png.PNG) |
+| ![Overview](powerbi/overview.png.PNG) | ![Detail](powerbi/details.png.PNG) | ![Insights](powerbi/insights.png.PNG) |
 
 ## Business problem
 
@@ -115,10 +115,10 @@ Headline numbers: Net Sales ₦56,456,060, 5,294 delivered orders, average order
 
 ```
   
-  powerbi/       EkoBites_Dasboard.pbix.pbix
-  powerbi/   overview.png.PNG detail.png.PNG ,insights.png.PNG
+  powerbi/EkoBites_Dasboard.pbix.pbix
+  powerbi/overview.png.PNG detail.png.PNG ,insights.png.PNG
   
-  README.md
+  Readme.md
 ```
 
 ## How to open
