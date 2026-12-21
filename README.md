@@ -1,5 +1,4 @@
-# ekobites-bi-dashboard
-Power Bi sales dashboard for a fictional lagos food delivery startup.
+
 # EkoBites Sales Dashboard (Power BI)
 
 An end-to-end business intelligence project for **EkoBites**, a **fictional** food-delivery startup in Lagos. It takes three messy CSV files, cleans them in Power Query, models them as a star schema, builds verified DAX measures, and delivers a three-page dashboard for a board of directors.
@@ -116,7 +115,7 @@ Headline numbers: Net Sales ₦56,456,060, 5,294 delivered orders, average order
 
 ```
   
-  powerbi/       BI analysis.pbix
+  powerbi/       EkoBites_Dasboard.pbix.pbix
   screenshots/   overview.png.PNG detail.png.PNG ,insights.png.PNG
   
   README.md
@@ -137,4 +136,4 @@ Headline numbers: Net Sales ₦56,456,060, 5,294 delivered orders, average order
 
 ## Author
 
-**Hannah Bisola Olaniyi** | www.linkedin.com/in/dataanalyst-girl | arianaolaitan@gmail.com]
+**Hannah Bisola Olaniyi** | www.linkedin.com/in/dataanalyst-girl | arianaolaitan@gmail.com
