@@ -137,4 +137,4 @@ Headline numbers: Net Sales ₦56,456,060, 5,294 delivered orders, average order
 
 ## Author
 
-**Hannah Bisola Olaniyi** | www.linkedin.com/in/dataanalyst-girl | arinaolaitan@gmail.com]
+**Hannah Bisola Olaniyi** | www.linkedin.com/in/dataanalyst-girl | arianaolaitan@gmail.com]
