@@ -115,7 +115,7 @@ Headline numbers: Net Sales ₦56,456,060, 5,294 delivered orders, average order
 
 ```
   
-  powerbi/EkoBites_Dasboard.pbix.pbix
+  powerbi/EkoBites_Dasboard.pbix
   powerbi/overview.png.PNG detail.png.PNG ,insights.png.PNG
   
   Readme.md
